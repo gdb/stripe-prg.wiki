@@ -68,7 +68,7 @@ For: Friday, April 6, 2012
 
 Assessment: loads of fun. Totally theoretical and useless, but really entertaining.
 
-## Papers from before this wiki page existed
+## Some papers from before this wiki page existed
 
 * "A Comparison of Software and Hardware Techniques for x86 Virtualization" http://pdos.csail.mit.edu/6.828/2011/readings/adams06vmware.pdf
 * "HotpathVM: An Effective JIT Compiler for Resource-constrained Devices" http://static.usenix.org/events/vee06/full_papers/p144-gal.pdf
