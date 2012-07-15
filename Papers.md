@@ -1,5 +1,11 @@
 # Paper Reading Group
 
+## The Interactive Museum Tour-Guide Robot
+
+For: July 14, 2012
+
+[https://www.aaai.org/Papers/AAAI/1998/AAAI98-002.pdf](https://www.aaai.org/Papers/AAAI/1998/AAAI98-002.pdf)
+
 ## Popularity is everything: A new approach to protecting passwords from statistical-guessing attacks
 
 For: July 13, 2012
