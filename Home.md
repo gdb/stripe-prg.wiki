@@ -1,1 +1,1 @@
-Welcome to the stripe-prg wiki!
+[Papers](https://github.com/gdb/stripe-prg/wiki/Papers)
