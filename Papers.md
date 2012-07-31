@@ -1,5 +1,17 @@
 # Paper Reading Group
 
+## Subcognition and the Limits of the Turing Test
+
+For: August 3, 2012
+
+[https://mywebspace.wisc.edu/lshapiro/web/Phil554_files/FrenchSubcognition.pdf](https://mywebspace.wisc.edu/lshapiro/web/Phil554_files/FrenchSubcognition.pdf)
+
+## Large-Scale Machine Learning at Twitter
+
+For: July 27, 2012
+
+[http://www.umiacs.umd.edu/~jimmylin/publications/Lin_Kolcz_SIGMOD2012.pdf](http://www.umiacs.umd.edu/~jimmylin/publications/Lin_Kolcz_SIGMOD2012.pdf)
+
 ## The Interactive Museum Tour-Guide Robot
 
 For: July 14, 2012
