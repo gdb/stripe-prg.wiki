@@ -1,5 +1,17 @@
 # Paper Reading Group
 
+## Chord: A Scalable Peer-to-peer Lookup Service for Internet Applications
+
+For: August 10, 2012
+
+(http://pdos.csail.mit.edu/papers/chord:sigcomm01/chord_sigcomm.pdf)[http://pdos.csail.mit.edu/papers/chord:sigcomm01/chord_sigcomm.pdf]
+
+## Rooter: A Methodology for the Typical Uniﬁcation of Access Points and Redundancy
+
+For: August 10, 2012
+
+(http://pdos.csail.mit.edu/scigen/rooter.pdf)[http://pdos.csail.mit.edu/scigen/rooter.pdf] (more background at (http://pdos.csail.mit.edu/scigen)[http://pdos.csail.mit.edu/scigen])
+
 ## Subcognition and the Limits of the Turing Test
 
 For: August 3, 2012
