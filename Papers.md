@@ -1,5 +1,9 @@
 # Paper Reading Group
 
+## Characterization and Measurement of TCP Traversal through NATs and Firewalls
+
+[http://nutss.gforge.cis.cornell.edu/pub/imc05-tcpnat.pdf](http://nutss.gforge.cis.cornell.edu/pub/imc05-tcpnat.pdf)
+
 ## Chord: A Scalable Peer-to-peer Lookup Service for Internet Applications
 
 For: August 10, 2012
