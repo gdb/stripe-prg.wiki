@@ -1,6 +1,14 @@
 # Paper Reading Group
 
+## Quantitative Analysis of Culture Using Millions of Digitized Books
+
+For: September 14, 2012
+
+[https://www.dropbox.com/s/bdlbgdqmeaygzt6/quantitative-analysis-of-culture-using-millions-of-digitized-books.pdf](https://www.dropbox.com/s/bdlbgdqmeaygzt6/quantitative-analysis-of-culture-using-millions-of-digitized-books.pdf)
+
 ## Characterization and Measurement of TCP Traversal through NATs and Firewalls
+
+For: August 17, 2012
 
 [http://nutss.gforge.cis.cornell.edu/pub/imc05-tcpnat.pdf](http://nutss.gforge.cis.cornell.edu/pub/imc05-tcpnat.pdf)
 
