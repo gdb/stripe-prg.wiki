@@ -1,5 +1,11 @@
 # Paper Reading Group
 
+## Capsicum: practical capabilities for UNIX
+
+For: September 28, 2012
+
+[https://www.dropbox.com/s/uoja02g4s3th6jb/capsicum-practical-capabilities-for-unix.pdf](https://www.dropbox.com/s/uoja02g4s3th6jb/capsicum-practical-capabilities-for-unix.pdf)
+
 ## Quantitative Analysis of Culture Using Millions of Digitized Books
 
 For: September 14, 2012
