@@ -66,6 +66,12 @@ For: June 26, 2012
 
 [http://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf](http://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf)
 
+## A Block-sorting Lossless Data Compression Algorithm
+
+For: June 19, 2012
+
+http://www.eecs.harvard.edu/~michaelm/CS222/burrows-wheeler.pdf
+
 ## An Incremental Approach to Compiler Construction
 
 For: June 12, 2012
