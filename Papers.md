@@ -1,5 +1,11 @@
 # Paper Reading Group
 
+## Spanner: Google's Globally-Distributed Database
+
+For: October 12, 2012
+
+[http://research.google.com/archive/spanner.html](http://research.google.com/archive/spanner.html)
+
 ## Capsicum: practical capabilities for UNIX
 
 For: September 28, 2012
