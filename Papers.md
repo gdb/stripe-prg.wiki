@@ -1,5 +1,11 @@
 # Paper Reading Group
 
+# Windows Azure Storage: A Highly Available Cloud Storage Service with Strong Consistency
+
+For: May 10, 2012
+
+[http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf)
+
 ## Spanner: Google's Globally-Distributed Database
 
 For: October 12, 2012
