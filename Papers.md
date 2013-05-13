@@ -2,7 +2,7 @@
 
 # Windows Azure Storage: A Highly Available Cloud Storage Service with Strong Consistency
 
-For: May 10, 2012
+For: May 10, 2013
 
 [http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf)
 
