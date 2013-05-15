@@ -138,8 +138,6 @@ For: Friday, April 6, 2012
 
 [http://arxiv.org/abs/1203.1895](http://arxiv.org/abs/1203.1895)
 
-Assessment: loads of fun. Totally theoretical and useless, but really entertaining.
-
 ## Some papers from before this wiki page existed
 
 * "A Comparison of Software and Hardware Techniques for x86 Virtualization" http://pdos.csail.mit.edu/6.828/2011/readings/adams06vmware.pdf
