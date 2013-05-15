@@ -1,10 +1,22 @@
 # Paper Reading Group
 
+# Mesos: A Platform for Fine-Grained Resource Sharing in the Data Center
+
+For: May 17, 2013
+
+[http://bnrg.cs.berkeley.edu/~adj/publications/paper-files/nsdi_mesos.pdf](http://bnrg.cs.berkeley.edu/~adj/publications/paper-files/nsdi_mesos.pdf)
+
 # Windows Azure Storage: A Highly Available Cloud Storage Service with Strong Consistency
 
 For: May 10, 2013
 
 [http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/11-calder.pdf)
+
+# Large-scale Incremental Processing Using Distributed Transactions and Notifications
+
+For: Feb 1, 2013
+
+[http://research.google.com/pubs/pub36726.html](http://research.google.com/pubs/pub36726.html)
 
 ## Spanner: Google's Globally-Distributed Database
 
