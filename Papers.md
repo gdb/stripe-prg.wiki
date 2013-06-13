@@ -1,5 +1,29 @@
 # Paper Reading Group
 
+## In Search of an Understandable Consensus Algorithm
+
+For: June 13, 2013
+
+[https://ramcloud.stanford.edu/wiki/download/attachments/11370504/raft.pdf](https://ramcloud.stanford.edu/wiki/download/attachments/11370504/raft.pdf)
+
+## The Human Side of Postmortems
+
+For: June 6, 2013
+
+[https://docs.google.com/a/stripe.com/file/d/0Byl4UKRYLErDVlJMNDNjaThiR2M/edit](https://docs.google.com/a/stripe.com/file/d/0Byl4UKRYLErDVlJMNDNjaThiR2M/edit)
+
+## End-To-End Arguments in System Design
+
+For: May 31, 2013
+
+[http://web.mit.edu/saltzer/www/publications/endtoend/endtoend.pdf](http://web.mit.edu/saltzer/www/publications/endtoend/endtoend.pdf)
+
+## Spark: Cluster Computing with Working Sets
+
+For: May 24, 2013
+
+[http://www.cs.berkeley.edu/~matei/papers/2010/hotcloud_spark.pdf](http://www.cs.berkeley.edu/~matei/papers/2010/hotcloud_spark.pdf)
+
 ## Mesos: A Platform for Fine-Grained Resource Sharing in the Data Center
 
 For: May 17, 2013
