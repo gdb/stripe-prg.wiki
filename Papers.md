@@ -1,5 +1,23 @@
 # Paper Reading Group
 
+## A Guided Tour of Data-Center Networking
+
+For: July 19, 2013
+
+[http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/pubs/archive/40404.pdf](http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/pubs/archive/40404.pdf)
+
+## The Emperor's Old Clothes
+
+For: July 12, 2013
+
+[http://web.archive.org/web/20070211210228/http://www.braithwaite-lee.com/opinions/p75-hoare.pdf](http://web.archive.org/web/20070211210228/http://www.braithwaite-lee.com/opinions/p75-hoare.pdf)
+
+## Chip and Pin is Broken
+
+For: June 20, 2013
+
+[http://www.cl.cam.ac.uk/~sjm217/papers/oakland10chipbroken.pdf]
+
 ## In Search of an Understandable Consensus Algorithm
 
 For: June 13, 2013
