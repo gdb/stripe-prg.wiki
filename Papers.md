@@ -1,5 +1,17 @@
 # Paper Reading Group
 
+## Unicorn: A System for Searching the Social Graph
+
+For: August 2, 2013
+
+[https://www.facebook.com/download/138915572976390/UnicornVLDB-final.pdf](https://www.facebook.com/download/138915572976390/UnicornVLDB-final.pdf)
+
+## TCP ex Machina: Computer-Generated Congestion Control
+
+For: July 26, 2013
+
+[http://web.mit.edu/remy/TCPexMachina.pdf](http://web.mit.edu/remy/TCPexMachina.pdf)
+
 ## A Guided Tour of Data-Center Networking
 
 For: July 19, 2013
