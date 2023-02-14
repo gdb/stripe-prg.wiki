@@ -4,7 +4,7 @@
 
 For: August 2, 2013
 
-[https://www.facebook.com/download/138915572976390/UnicornVLDB-final.pdf](https://www.facebook.com/download/138915572976390/UnicornVLDB-final.pdf)
+[https://research.facebook.com/file/511998979898815/unicorn-a-system-for-searching-the-social-graph.pdf](https://research.facebook.com/file/511998979898815/unicorn-a-system-for-searching-the-social-graph.pdf)
 
 ## TCP ex Machina: Computer-Generated Congestion Control
 
